@@ -1,0 +1,57 @@
+:root {
+  --bg: #fbfbfd;
+  --card: #ffffff;
+  --text: #1d1d1f;
+  --sub: #6e6e73;
+  --line: #e5e5ea;
+  --accent: #0a66ff;
+  --pro: #ff8a00;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0d0d0f; --card: #1a1a1d; --text: #f5f5f7; --sub: #a1a1a6; --line: #2c2c30; --accent: #4d8dff; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+  word-break: keep-all;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-weight: 800; font-size: 20px; letter-spacing: .08em; color: var(--text); }
+nav a { color: var(--sub); margin-left: 20px; font-size: 15px; }
+.hero { padding: 88px 0 56px; }
+.hero h1 { font-size: 40px; line-height: 1.25; margin: 0 0 16px; letter-spacing: -.02em; }
+.hero p { font-size: 18px; color: var(--sub); margin: 0; max-width: 620px; }
+.hero .en { font-size: 15px; margin-top: 12px; }
+h2 { font-size: 24px; margin: 0 0 20px; letter-spacing: -.01em; }
+section { padding: 32px 0 48px; }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.app { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+.app img { width: 72px; height: 72px; border-radius: 18px; display: block; margin-bottom: 18px; }
+.app h3 { margin: 0 0 6px; font-size: 20px; }
+.app .tag { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: var(--accent); border-radius: 6px; padding: 1px 8px; margin-left: 6px; vertical-align: 3px; }
+.app .tag.pro { background: var(--pro); }
+.app p { margin: 0 0 14px; color: var(--sub); }
+.app ul { margin: 0 0 18px; padding-left: 18px; }
+.app li { margin: 2px 0; }
+.links a { margin-right: 16px; font-size: 15px; }
+.contact { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+.contact dl { display: grid; grid-template-columns: 110px 1fr; gap: 8px 16px; margin: 0; }
+.contact dt { color: var(--sub); }
+.contact dd { margin: 0; }
+footer { border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; padding: 28px 0 48px; margin-top: 24px; }
+.doc { padding: 56px 0 24px; max-width: 720px; }
+.doc h1 { font-size: 30px; margin: 0 0 8px; }
+.doc .meta { color: var(--sub); margin: 0 0 32px; }
+.doc h2 { font-size: 19px; margin: 32px 0 8px; }
+.doc p, .doc li { color: var(--text); }
+@media (max-width: 560px) {
+  .hero { padding: 56px 0 32px; }
+  .hero h1 { font-size: 30px; }
+  nav a { margin-left: 14px; }
+}
